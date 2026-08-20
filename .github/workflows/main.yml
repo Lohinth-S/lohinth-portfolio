@@ -1,5 +1,4 @@
 name: Deploy Vite Portfolio
-
 on:
   push:
     branches:
