@@ -1,6 +1,6 @@
 import React from 'react';
 import { X, Printer, Mail, MapPin, Phone, GraduationCap, Briefcase, Award, CheckCircle, FolderGit2, FileText } from 'lucide-react';
-import { profileData, experienceData, educationData, skillsData, projectsData, certificationsData } from '../data/portfolioData';
+import { profileData, experienceData, educationData, skillsData, projectsData, certificationsData } from '../data/PortfolioData';
 
 interface ResumeModalProps {
   isOpen: boolean;

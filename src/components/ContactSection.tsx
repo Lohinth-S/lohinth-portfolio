@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Mail, Send, Check, Copy, Linkedin, Github, Globe, Phone, MapPin, Sparkles, MessageSquare } from 'lucide-react';
-import { profileData } from '../data/portfolioData';
+import { profileData } from '../data/PortfolioData';
 
 export const ContactSection: React.FC = () => {
   const [formData, setFormData] = useState({

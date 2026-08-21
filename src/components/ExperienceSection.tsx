@@ -1,6 +1,6 @@
 import React from 'react';
 import { Briefcase, Calendar, MapPin, CheckCircle, GraduationCap, Award, CheckCircle2, ChevronRight } from 'lucide-react';
-import { experienceData, educationData, certificationsData } from '../data/portfolioData';
+import { experienceData, educationData, certificationsData } from '../data/PortfolioData';
 
 export const ExperienceSection: React.FC = () => {
   return (

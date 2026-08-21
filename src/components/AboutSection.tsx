@@ -1,6 +1,6 @@
 import React from 'react';
 import { Cpu, Server, Layout, ShieldCheck, Award, GraduationCap, Sparkles, CheckCircle2, Code2, Database } from 'lucide-react';
-import { statsData, profileData, educationData, certificationsData } from '../data/portfolioData';
+import { statsData, profileData, educationData, certificationsData } from '../data/PortfolioData';
 
 interface AboutSectionProps {
   onContactMe: () => void;

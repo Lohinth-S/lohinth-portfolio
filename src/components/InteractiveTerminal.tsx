@@ -1,6 +1,6 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { Terminal as TerminalIcon, X, Maximize2, Minimize2, CornerDownLeft, Sparkles } from 'lucide-react';
-import { profileData, skillsData, projectsData, statsData, educationData, certificationsData } from '../data/portfolioData';
+import { profileData, skillsData, projectsData, statsData, educationData, certificationsData } from '../data/PortfolioData';
 
 interface InteractiveTerminalProps {
   isOpen: boolean;

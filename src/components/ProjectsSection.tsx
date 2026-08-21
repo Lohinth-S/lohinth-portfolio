@@ -1,6 +1,6 @@
 import React, { useState, useMemo } from 'react';
 import { ExternalLink, Github, ArrowUpRight, Server, Layers, Cpu, CheckCircle, Sparkles } from 'lucide-react';
-import { projectsData } from '../data/portfolioData';
+import { projectsData } from '../data/PortfolioData';
 import { Project } from '../types';
 
 interface ProjectsSectionProps {

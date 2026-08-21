@@ -1,6 +1,6 @@
 import React, { useState, useMemo } from 'react';
 import { Search, CheckCircle2, Layers, Cpu, Database, Cloud, Code, Sparkles } from 'lucide-react';
-import { skillsData } from '../data/portfolioData';
+import { skillsData } from '../data/PortfolioData';
 
 export const SkillsSection: React.FC = () => {
   const [selectedCategory, setSelectedCategory] = useState<string>('All');

@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Terminal, FileText, Menu, X, Code2 } from 'lucide-react';
-import { profileData } from '../data/portfolioData';
+import { profileData } from '../data/PortfolioData';
 
 interface NavbarProps {
   activeSection: string;

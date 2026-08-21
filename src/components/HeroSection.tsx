@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { ArrowRight, Github, Linkedin, Globe, Mail, Phone, Copy, Check, Terminal as TerminalIcon, Sparkles } from 'lucide-react';
-import { profileData } from '../data/portfolioData';
+import { profileData } from '../data/PortfolioData';
 
 interface HeroSectionProps {
   onViewProjects: () => void;
